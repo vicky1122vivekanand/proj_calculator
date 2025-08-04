@@ -1,0 +1,40 @@
+body{
+    background-color:bisque;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.main{
+    height: 448px;
+    width: 293px;
+    background-color: rgb(54, 85, 126);
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: darkred;
+}
+.display{
+    height: 80px;
+    width:285px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: red;
+    border-radius: 10px;
+
+}
+button{
+    height: 70px;
+    width:68px;
+    border-radius:10px;
+    margin:1px;
+    font-size: 30px;
+    cursor: pointer;
+    background-color: rgb(48, 43, 43);
+    color:white;
+    box-shadow: brown;
+}
+.row{
+    background-color: rgb(145, 145, 226);
+}
